@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_tabulate_derived",
+  "source_file": "homework_1.sas",
+  "source_blob_sha": "9e0394c744cffdcce2923665baea04d342b3c951",
+  "source_commit": "5ee5b1f05131b67b35724e9846fc4143092df205",
+  "notes": "Q2: derives average_length and average_width from FisherIris1's sepal/petal measurements, then reports mean/std/median/q1/q3 by species via PROC TABULATE. PROC IMPORT of FisherIris1.xlsx (hardcoded path) replaced with inline DATALINES sampled from the same workbook (10 rows/species); the derived-variable DATA step and PROC TABULATE logic are unchanged."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sgplot_scatter_box",
+  "source_file": "homework_1.sas",
+  "source_blob_sha": "9e0394c744cffdcce2923665baea04d342b3c951",
+  "source_commit": "5ee5b1f05131b67b35724e9846fc4143092df205",
+  "notes": "Q3: scatter plot of SepalLength vs SepalWidth grouped by species, plus boxplots of SepalLength and SepalWidth by species, from FisherIris1 data. PROC IMPORT of FisherIris1.xlsx (hardcoded path) replaced with inline DATALINES sampled from the same workbook (10 rows/species). Two TITLE statements missing closing semicolons in the original (script errors present in any SAS engine) were corrected. The original overlays both VBOX statements plus a Y2AXIS in one PROC SGPLOT; shipped here as two separate PROC SGPLOT calls, one boxplot per measurement -- same species grouping and boxplot content."
+}

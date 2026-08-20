@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tabulate_merge",
+  "source_file": "homework_1.sas",
+  "source_blob_sha": "9e0394c744cffdcce2923665baea04d342b3c951",
+  "source_commit": "5ee5b1f05131b67b35724e9846fc4143092df205",
+  "notes": "Q1: merges FisherIris1 (Setosa+Versicolor) and FisherIris2 (Virginica) by species and reports N/min/max via PROC TABULATE. PROC IMPORT of the two xlsx files (hardcoded paths) replaced with inline DATALINES sampled directly from the same two workbooks (10 rows/species); MERGE BY species logic unchanged, with a PROC SORT added since the original relied on PROC IMPORT happening to deliver rows pre-grouped by species."
+}
